@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: white;
+}
+
+main{
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5vh;
+    border: solid #fc4343 2px;
+}
+
+.buttons{
+    width: 80px;
+}
+
+button{
+    padding: 7px;
+    border-radius: 3px;
+    border: solid #000000 2px;
+    background-color: aliceblue;
+    cursor: pointer;
+}
